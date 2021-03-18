@@ -14,17 +14,17 @@
 ## Reaction
 ## List
 
-#Operators
-##Addition
-##Multiplication
-##Division(?)
+# Operators
+## Addition
+## Multiplication
+## Division(?)
 
 # Methods
-##Inbuilt Methods
+## Inbuilt Methods
 
-###Print
-###SSA/Simulate
+### Print
+### SSA/Simulate
 
 # Control Structures
-##If statement
-##For/While Loop
+## If statement
+## For/While Loop
