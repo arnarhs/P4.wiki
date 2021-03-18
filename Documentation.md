@@ -22,9 +22,10 @@ It is also unclear whether this will actually be a primitive or constructed type
 ## Reaction
 
 Declared: `reaction`
-Declared and initialized: `reaction ab: a => b + c`
-Literal: `a => b + c`
 
+Declared and initialized: `reaction ab: a => b + c`
+
+Literal: `a => b + c`
 
 ## List
 
@@ -35,7 +36,6 @@ Literal: `a => b + c`
 
 # Methods
 ## Inbuilt Methods
-
 ### Print
 ### SSA/Simulate
 
