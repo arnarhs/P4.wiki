@@ -27,6 +27,43 @@ Declared and initialized: `reaction ab: a => b + c`
 
 Literal: `a => b + c`
 
+## Addition
+
+Declared: ´+´
+
+Declared and initialized: ´a + b´
+
+Literal: `a => b + c`
+
+## Expression
+
+super class which is inherited by classes such as: Addition, multiplication, number, Variable and VariableDeclaration. (Not reaction?)
+
+## Multiplication
+
+Declared: ´*´
+
+Declared and initialized: ´a * b´
+
+Literal: `a => b * c`
+
+## Number
+
+declared: ´species´ or a number such as ´3´
+
+currently only of type ´INT´
+
+Literal: `2a => b * c`
+
+## Reaction
+
+Declared: 
+
+Declared and initialized: ´a * b´
+
+Literal: `a => b * c`
+
+
 ## List
 
 # Operators
