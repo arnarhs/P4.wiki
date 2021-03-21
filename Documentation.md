@@ -19,6 +19,7 @@ It is also unclear whether this will actually be a primitive or constructed type
 
 
 # Constructed Types
+
 ## Reaction
 
 Declared: `reaction`
@@ -55,13 +56,21 @@ currently only of type ´INT´
 
 Literal: `2a => b * c`
 
-## Reaction
+## Variable
+Declared as type of integer and represents the chemical molarity of a species in a solution
 
-Declared: 
+Declared: ´species´
 
-Declared and initialized: ´a * b´
+Declared and initialized: `species a: 4`
 
-Literal: `a => b * c`
+Literal: `a => b + c`
+
+## VariableDecleration
+Initializes a variable
+
+Declared: ´type id: value´
+
+Declared and initialized: `species a: 4`
 
 
 ## List
