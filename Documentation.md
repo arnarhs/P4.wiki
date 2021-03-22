@@ -87,11 +87,9 @@ Declared and initialized: `species a: 4`
 
 # Control Structures
 ## If statement
+
 ## For/While Loop
 The for statement executes a statement or block of statements if its condition is true. <br>
 ; Example
 : for (initilizer; condition; iterator){
 : `body´
-### `for (initilizer; condition; iterator){`
-###     `body´
-### `}´
