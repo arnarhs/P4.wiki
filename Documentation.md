@@ -88,3 +88,6 @@ Declared and initialized: `species a: 4`
 # Control Structures
 ## If statement
 ## For/While Loop
+Literal: for (initilizer; condition; iterator){
+Literal:     body
+Literal: }
