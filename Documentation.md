@@ -76,9 +76,23 @@ literal: ´species | reaction´
 
 # Operators
 ## Addition
-## Multiplication
-## Division(?)
+Operator: `+`
 
+Description: Adds together two values.
+
+Example: x + y
+## Multiplication
+Operator: `*`
+
+Description: Multiplies two values.
+
+Example: x * y
+## Division(?)
+Operator: `/`
+
+Description: Divides one value by another.
+
+Example: x / y
 # Methods
 ## Inbuilt Methods
 ### Print
