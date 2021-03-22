@@ -37,7 +37,7 @@ Literal: `b + c`
 
 ## Expression
 
-super class which is inherited by classes such as: Addition, multiplication, number, Variable and VariableDeclaration. (Not reaction?)
+super class which is inherited by classes such as: Addition, multiplication, number, Variable, Reaction and VariableDeclaration.
 
 ## Multiplication
 
