@@ -88,6 +88,7 @@ Declared and initialized: `species a: 4`
 # Control Structures
 ## If statement
 ## For/While Loop
-Literal: `for (initilizer; condition; iterator){`
-Literal:     body
-Literal: }
+The for statement executes a statement or block of statements if its condition is true.
+`for (initilizer; condition; iterator){`
+     `body´
+`}´
