@@ -1,6 +1,5 @@
 # Primitive Types
 ## Boolean
-## Floating numbers
 ## Integer
 
 `int number: 5`
