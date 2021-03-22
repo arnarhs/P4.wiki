@@ -33,7 +33,7 @@ Declared: ´+´
 
 Declared and initialized: ´a + b´
 
-Literal: `a => b + c`
+Literal: `b + c`
 
 ## Expression
 
@@ -45,7 +45,7 @@ Declared: ´*´
 
 Declared and initialized: ´a * b´
 
-Literal: `a => b * c`
+Literal: `3 * 4`
 
 ## Number
 
@@ -53,7 +53,7 @@ declared: ´species´ or a number such as ´3´
 
 currently only of type ´INT´
 
-Literal: `2a => b * c`
+Literal: `5`
 
 ## Variable
 Declared as type of integer and represents the chemical molarity of a species in a solution
@@ -62,7 +62,7 @@ Declared: ´species´
 
 Declared and initialized: `species a: 4`
 
-Literal: `a => b + c`
+Literal: `Iron`
 
 ## VariableDecleration
 Initializes a variable
@@ -71,7 +71,7 @@ Declared: ´type id: value´
 
 Declared and initialized: `species a: 4`
 
-
+literal: ´species | reaction´
 ## List
 
 # Operators
