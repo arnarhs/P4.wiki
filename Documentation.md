@@ -87,9 +87,17 @@ Declared and initialized: `species a: 4`
 
 # Control Structures
 ## If statement
-
+The If statement executes if the condition holds true.
+1.     if (condition)
+2.         body
+3.     }
 ## For/While Loop
 The for statement executes a statement or block of statements if its condition is true. <br />
 1.     for (initializer; condition; iterator){ 
 2.         body 
 3.     } 
+<br>
+The While statement executes a statement or block while its condition holds true.
+1.     while(condition){
+2.          body
+3.     }
