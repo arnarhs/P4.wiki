@@ -90,6 +90,6 @@ Declared and initialized: `species a: 4`
 
 ## For/While Loop
 The for statement executes a statement or block of statements if its condition is true. <br />
-`for (initilizer; condition; iterator){´ <br />
-`body´ <br />
-`}´ <br />
+`for (initilizer; condition; iterator){` <br />
+`body` <br />
+`}` <br />
