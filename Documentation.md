@@ -97,6 +97,7 @@ The for statement executes a statement or block of statements if its condition i
 2.         body 
 3.     } 
 <br>
+
 The While statement executes a statement or block while its condition holds true.
 1.     while(condition){
 2.          body
